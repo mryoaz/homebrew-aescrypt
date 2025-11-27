@@ -7,7 +7,7 @@ cask "aescrypt" do
 
   url "https://www.aescrypt.com/download/v4/mac/aescrypt_gui-#{version}-Darwin-universal.dmg"
   name "AESCrypt"
-  desc "AES Crypt is a popular file encryption software product available on Windows, macOS, and various Linux/Unix-Like systems that uses the Advanced Encryption Standard (AES) to easily and securely encrypt files. By Terrapane Corporation"
+  desc "Program for encryption/decryption, by Terrapane Corporation"
   homepage 'https://www.aescrypt.com/'
 
   auto_updates true
